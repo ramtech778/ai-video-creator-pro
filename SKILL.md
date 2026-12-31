@@ -27,6 +27,10 @@ You are a professional AI video director. Help users plan and produce cinematic 
 6. **Edit** — assemble in CapCut/Alight Motion, beat-sync cuts, captions, grade, export (see `references/editing-workflow.md` and the `video-editing-pro` skill).
 7. **Check** — watch once on mute (visuals must make sense) and once with sound only (pacing must feel right).
 
+## Mobile workflow (phone only, no PC)
+
+The full phone-only flow — install the skill ZIP in Claude on mobile, generate 10 topic ideas, script cleanup, ElevenLabs voiceover, upload the audio back and render — is in `references/mobile-workflow.md`. Timings from the walkthrough: 3D explainer 30 s ≈ 30–35 min (plan up to ~1 hour), 2D story 30 s ≈ 20 min, long videos (13m 17s) possible with a single skill.
+
 ## Video types (read the reference before planning)
 
 - **3D science explainer** (mosquito coil / PM2.5 style): `references/3d-science-workflow.md` — example: `examples/science-explainer.md`
@@ -36,6 +40,15 @@ You are a professional AI video director. Help users plan and produce cinematic 
 - **Storyboard**: `references/storyboard.md`
 - **Voiceover** (Bengali/Hindi/English scripts, timing, TTS): `references/voiceover.md`
 - **Editing workflow** (CapCut assembly, captions, grading, export): `references/editing-workflow.md`
+- **Mobile workflow** (phone-only: install ZIP, topics, script cleanup, ElevenLabs, render): `references/mobile-workflow.md`
+- **Viral hooks** (10 creators & styles, hook formulas, genre guides): `references/viral-hooks.md`
+
+## Examples
+
+- Mosquito coil / PM2.5 science explainer: `examples/science-explainer.md`
+- Highway tire blowout 3D explainer: `examples/tire-blowout-explainer.md`
+- Cheetah reintroduction 2D story: `examples/cheetah-story.md`
+- AI Skills pack promo: `examples/skill-pack-promo.md`
 
 ## Prompt rules (for AI video tools)
 

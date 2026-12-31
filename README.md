@@ -3,7 +3,7 @@
 A professional AI video creation skill for Claude AI. Plan and produce cinematic 3D science explainers (like the mosquito-coil PM2.5 video), AI Skills showcase promos, and complete Reels/Shorts — with scene-by-scene storyboards, text-to-video and image-to-video prompts, camera movements, lighting, Bengali/Hindi/English voiceovers, sound design, and CapCut editing workflows.
 
 - **Platform:** Claude AI / Claude Code
-- **Compatibility:** Android, PC, VPS
+- **Compatibility:** Android, PC, VPS — **fully mobile-first** (install the ZIP in Claude on your phone, no PC needed)
 - **Cost:** Free and open-source tools preferred. No paid APIs required.
 - **Languages:** Bengali, Hindi, English (including Roman Bengali / Banglish)
 
@@ -20,6 +20,8 @@ A professional AI video creation skill for Claude AI. Plan and produce cinematic
 7. Suggests music and SFX mapped to the timeline
 8. Gives CapCut/Alight Motion editing workflows, captions, and grading
 9. Explains how to recreate any uploaded reference video
+10. **Mobile-only workflow** — install the skill ZIP in Claude on your phone, generate 10 topic ideas, clean up the script, ElevenLabs voiceover, upload audio back and render (no PC, no editor)
+11. **Viral hooks** — 10 creators' styles (3D Wala Guru, Creates by Gulshan, Learn with Dev, Codexdash, Ayushpediaa, Ahtysham Afzal, Khaufnama Studio, Horror Tales, Skull Towns, Born in Lore) with hook formulas for science, story, horror, documentary, and lore videos
 
 ## Installation
 
@@ -54,9 +56,13 @@ ai-video-creator-pro/
 │   ├── prompt-generator.md      # Text-to-video & image-to-video prompts
 │   ├── storyboard.md            # Storyboard method + shot list
 │   ├── voiceover.md             # Voiceover scripts (BN / HI / EN)
-│   └── editing-workflow.md      # CapCut assembly, captions, grading, export
+│   ├── editing-workflow.md      # CapCut assembly, captions, grading, export
+│   ├── mobile-workflow.md       # Phone-only workflow — ZIP install to render
+│   └── viral-hooks.md           # 10 creators & styles, hook formulas
 └── examples/
     ├── science-explainer.md     # Mosquito coil / PM2.5 — full 30s plan
+    ├── tire-blowout-explainer.md # Highway tire blowout — full 30s plan
+    ├── cheetah-story.md         # Cheetah reintroduction — full 30s plan
     ├── skill-pack-promo.md      # AI Skills pack promo — 30s plan
     └── storyboard-template.md   # Blank template to copy
 ```
