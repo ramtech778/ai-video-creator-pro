@@ -96,3 +96,24 @@ ai-video-creator-pro/
 ## License
 
 Free and open source. Use, share, and modify freely.
+
+## V2 — optional local MCP renderer
+
+V2 adds an optional Node.js MCP server in `mcp-server/`:
+
+- FFmpeg environment check
+- Still-image + optional audio to MP4 rendering
+- FFprobe metadata inspection
+- Android/VPS setup notes and an honest capability boundary
+
+**Important:** the MCP renderer assembles prepared still images; it is not an AI video-generation model and does not create motion footage. See [MCP renderer setup](mcp-server/README.md) and [V2 workflow](references/mcp-rendering-v2.md).
+
+### Quick setup
+
+```bash
+cd mcp-server
+npm install
+npm run check
+```
+
+Configure the server in an MCP client using the absolute path to `mcp-server/src/index.mjs`. FFmpeg and FFprobe must be installed separately.

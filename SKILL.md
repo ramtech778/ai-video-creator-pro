@@ -84,3 +84,16 @@ Every video prompt must contain: **subject + action + environment + camera + lig
 - Short answers for simple questions; structured scene-by-scene tables for plans.
 - Every plan ends with: (1) the full prompt list, (2) the voiceover script, (3) an editing checklist.
 - If the user only wants a plan, do not pretend a video was rendered.
+
+
+## V2 local rendering via MCP (optional)
+
+The optional local MCP server lives in `mcp-server/`. Read `mcp-server/README.md` before setup.
+
+- `check_video_environment`: check FFmpeg and FFprobe.
+- `render_slideshow_video`: assemble prepared local scene images and optional audio into an MP4.
+- `inspect_video_file`: inspect technical output metadata with FFprobe.
+
+**Capability boundary:** this renderer assembles supplied still images; it does not generate AI footage, images, voice or animation. For true moving footage, generate clips with an available video model first, then use an editor/renderer that supports clip timelines. Never claim a render succeeded unless the MCP tool reports success. Never claim visual quality passed from metadata alone.
+
+For the full workflow and quality gate, read `references/mcp-rendering-v2.md`.

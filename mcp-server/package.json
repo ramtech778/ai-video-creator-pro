@@ -1,0 +1,14 @@
+{
+  "name": "ai-video-creator-pro-mcp",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local FFmpeg MCP renderer for AI Video Creator Pro",
+  "bin": { "ai-video-creator-pro-mcp": "./src/index.mjs" },
+  "scripts": { "start": "node src/index.mjs", "check": "node --check src/index.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  }
+}
